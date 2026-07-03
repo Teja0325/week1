@@ -1,0 +1,49 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "oops.Main",
+            "projectName": "training"
+        },
+        {
+            "type": "java",
+            "name": "StudentArrays",
+            "request": "launch",
+            "mainClass": "arraysandstrings.StudentArrays",
+            "projectName": "training"
+        },
+        {
+            "type": "java",
+            "name": "EmployeeStrings",
+            "request": "launch",
+            "mainClass": "arraysandstrings.EmployeeStrings",
+            "projectName": "training"
+        },
+        {
+            "type": "java",
+            "name": "Datatypes",
+            "request": "launch",
+            "mainClass": "javabasics.Datatypes",
+            "projectName": "training"
+        },
+        {
+            "type": "java",
+            "name": "array",
+            "request": "launch",
+            "mainClass": "javabasics.array",
+            "projectName": "training"
+        },
+        {
+            "type": "java",
+            "name": "Launch oppsconcept Main",
+            "request": "launch",
+            "mainClass": "oppsconcept.Main",
+            "projectName": "training",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
